@@ -25,3 +25,22 @@ text = "python is powerful"
 
 print(re.findall("python",text))
 print(re.findall("power",text))
+
+
+#understanding repetation operations
+text = "a aa aaa aaaa b ab abb"
+
+print(re.findall(r'a*',text))
+print(re.findall(r'a+',text))
+print(re.findall(r'a?',text))
+
+
+#charecter classes 
+text = "pyThon123 Java 456 C++"
+
+print(re.findall(r'[A-Z]',text))
+print(re.findall(r'[0-9]',text))
+print(re.findall(r'[A-Za-z]+',text))
+
+
+# grouping example
