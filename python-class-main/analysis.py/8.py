@@ -44,3 +44,31 @@ print(re.findall(r'[A-Za-z]+',text))
 
 
 # grouping example
+import re
+text = "2025-12-16"
+pattern = r"(\d{4})-(\d{2})-(\d{2})"
+result = re.search(pattern,text)
+
+if result:
+    print(result.group(0))
+    print(result.group(1))
+    print(result.group(2))
+    print(result.group(3))
+
+
+    #texnique 1:word boundaries
+text = "cat category scatter cat"
+print(re.findall(r'\bcat\b',text))
+
+
+# tecnique 2 :graddy and non greaddyy mattching
+text = "<p> Hello </p><p> World</p>"
+print(re.findall(r'<.*',text))
+print(re.findall(r'<.?',text))
+
+
+
+#technique 3:case - insentive matching
+text = "python PYTHON Python"
+print(re.findall(r'python',text,re.IGNORECASE))
+print(re.findall(r'python',text))
